@@ -1,0 +1,220 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis 15 Años - F1 Celeste</title>
+    
+    <!-- Tipografía elegante para los títulos y deportiva para la F1 -->
+    <link href="https://fonts.googleapis.com/css2?family=Formula1:wght@700&family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- ESTILOS GENERALES Y COLORES (CSS) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0d1b2a; /* Fondo azul oscuro de noche */
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        /* Patrón de bandera de cuadros en los bordes */
+        .checkered-banner {
+            background-image: 
+                linear-gradient(45deg, #ffffff 25%, transparent 25%), 
+                linear-gradient(-45deg, #ffffff 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #ffffff 75%), 
+                linear-gradient(-45deg, transparent 75%, #ffffff 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            background-color: #000000;
+            height: 15px;
+            width: 100%;
+        }
+
+        /* --- PORTADA --- */
+        .hero {
+            padding: 60px 20px;
+            background: linear-gradient(180deg, rgba(13,27,42,0.8) 0%, rgba(20,40,65,0.9) 100%);
+            border-bottom: 3px solid #8ecae6; /* Línea celeste */
+        }
+
+        .f1-badge {
+            background-color: #8ecae6; /* Celeste F1 */
+            color: #000000;
+            font-size: 0.9rem;
+            font-weight: bold;
+            padding: 5px 15px;
+            display: inline-block;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 0 15px rgba(142, 202, 230, 0.6);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: #8ecae6; /* Celeste */
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #e0e1dd;
+            margin-bottom: 30px;
+        }
+
+        /* --- CONTENEDOR DE DETALLES --- */
+        .info-container {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            border: 1px solid rgba(142, 202, 230, 0.2);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            width: 90%;
+        }
+
+        .info-block {
+            margin-bottom: 25px;
+        }
+
+        .info-block h2 {
+            color: #8ecae6;
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-block p {
+            font-size: 1.1rem;
+            color: #f1faee;
+        }
+
+        /* --- BOTONES INTERACTIVOS --- */
+        .btn {
+            display: block;
+            max-width: 280px;
+            margin: 20px auto;
+            padding: 15px 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        /* Botón de Google Maps */
+        .btn-maps {
+            background-color: transparent;
+            color: #8ecae6;
+            border: 2px solid #8ecae6;
+        }
+
+        .btn-maps:hover {
+            background-color: #8ecae6;
+            color: #000000;
+            box-shadow: 0 0 15px rgba(142, 202, 230, 0.4);
+        }
+
+        /* Botón de WhatsApp */
+        .btn-whatsapp {
+            background-color: #25d366; /* Verde WhatsApp */
+            color: #ffffff;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128c7e;
+            transform: scale(1.05);
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        footer {
+            margin-top: 50px;
+            padding: 30px 20px;
+            background-color: #000000;
+            font-size: 0.8rem;
+            color: #a8dadc;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bandera de cuadros arriba -->
+    <div class="checkered-banner"></div>
+
+    <!-- PORTADA -->
+    <section class="hero">
+        <div class="f1-badge">Grand Prix de Mis 15 Años 🏎️</div>
+        <h1>¡MIS 15 AÑOS!</h1>
+        <p class="subtitle">"La carrera más importante de mi vida está por comenzar..."</p>
+        <p style="font-size: 1.5rem; font-weight: bold; color: #8ecae6;">ASTRID SARAHI</p>
+    </section>
+
+    <!-- DETALLES DEL EVENTO -->
+    <div class="info-container">
+        
+        <div class="info-block">
+            <h2>🚦 Semáforo en Verde</h2>
+            <p>Sábado, 12 de Diciembre de 2026</p>
+            <p>Hora de salida: 6:00 PM</p>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid rgba(142, 202, 230, 0.2); margin: 20px 0;">
+
+        <div class="info-block">
+            <h2>📍 Pista de Celebración</h2>
+            <p>Salón de Eventos "El Gran Premio"</p>
+            <p>Avenida Principal #12, Municipio Lindo</p>
+        </div>
+
+        <!-- Botón interactivo de Google Maps -->
+        <!-- Cambia el enlace de abajo por la ubicación real del evento -->
+        <a href="https://maps.google.com/?q=Salon+de+Eventos+El+Gran+Premio" target="_blank" class="btn btn-maps">
+            🏎️ Ver pista en Google Maps
+        </a>
+
+        <hr style="border: 0; border-top: 1px solid rgba(142, 202, 230, 0.2); margin: 20px 0;">
+
+        <div class="info-block">
+            <h2>💬 Confirmar Asistencia</h2>
+            <p>Por favor confirma tu asistencia antes del 1 de Diciembre para asegurar tu pase de pits.</p>
+        </div>
+
+        <!-- Botón interactivo de WhatsApp -->
+        <!-- Cambia el número 50300000000 por el número de tu cliente (incluyendo código de país) -->
+        <a href="https://wa.me/50300000000?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20Grand%20Prix%20de%20tus%2015%20años." target="_blank" class="btn btn-whatsapp">
+            📲 Confirmar por WhatsApp
+        </a>
+
+    </div>
+
+    <!-- Bandera de cuadros abajo -->
+    <div class="checkered-banner"></div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>¡Te espero en la línea de meta!</p>
+        <p style="opacity: 0.5;">Creado con ❤️ por FC Invites</p>
+    </footer>
+
+</body>
+</html>
